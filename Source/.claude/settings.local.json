@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(find \"c:\\\\Users\\\\29819\\\\Documents\\\\Unreal Projects\\\\MyFPS_CPP_UE5.5-main\" -type f \\\\\\( -name \"*.uasset\" -o -name \"*.umap\" -o -name \"*.ini\" -o -name \"*.json\" -o -name \"*.txt\" \\\\\\) 2>/dev/null | head -80)",
-      "Read(//c/Users/29819/Documents/Unreal Projects/MyFPS_CPP_UE5.5-main/**)"
-    ]
-  }
-}
