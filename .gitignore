@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.opendb
+*.db
+*.ipch
+
+# Unreal Engine - Build outputs
+Binaries/
+Intermediate/
+DerivedDataCache/
+
+# Unreal Engine - Runtime
+Saved/
+
+# Unreal Engine - Solution file (auto-generated)
+*.sln
+
+# Large auto-generated map data
+Content/*/Maps/*_BuiltData.uasset
